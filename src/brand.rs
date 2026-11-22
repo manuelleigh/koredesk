@@ -13,6 +13,10 @@ pub fn configure_brand() {
         "soporte.kore.pe".to_owned(),
     );
     defaults.insert(
+        "api-server".to_owned(),
+        "https://soporte.kore.pe".to_owned(),
+    );
+    defaults.insert(
         "key".to_owned(),
         "YqTikiFG8k9OTbClIwCY2ZFusnehsJHA5MXB2rtq1R8=".to_owned(),
     );
@@ -27,6 +31,14 @@ pub fn configure_brand() {
     defaults.insert("enable-clipboard".to_owned(), "Y".to_owned());
     defaults.insert("enable-file-transfer".to_owned(), "Y".to_owned());
     defaults.insert("enable-audio".to_owned(), "Y".to_owned());
+    defaults.insert("enable-remote-restart".to_owned(), "Y".to_owned());
+    defaults.insert("enable-block-input".to_owned(), "Y".to_owned());
+    defaults.insert("enable-privacy-mode".to_owned(), "Y".to_owned());
+    defaults.insert("enable-terminal".to_owned(), "Y".to_owned());
+    defaults.insert("enable-tunnel".to_owned(), "Y".to_owned());
+    defaults.insert("enable-remote-printer".to_owned(), "Y".to_owned());
+    defaults.insert("enable-camera".to_owned(), "Y".to_owned());
+    defaults.insert("allow-remote-config-modification".to_owned(), "Y".to_owned());
     defaults.insert("access-mode".to_owned(), "full".to_owned());
     defaults.insert("allow-remote-input".to_owned(), "Y".to_owned());
     defaults.insert("disable-floating-window".to_owned(), "Y".to_owned());
@@ -39,6 +51,10 @@ pub fn configure_brand() {
     overwrite.insert(
         "custom-rendezvous-server".to_owned(),
         "soporte.kore.pe".to_owned(),
+    );
+    overwrite.insert(
+        "api-server".to_owned(),
+        "https://soporte.kore.pe".to_owned(),
     );
     overwrite.insert(
         "key".to_owned(),
@@ -54,6 +70,14 @@ pub fn configure_brand() {
     overwrite.insert("enable-clipboard".to_owned(), "Y".to_owned());
     overwrite.insert("enable-file-transfer".to_owned(), "Y".to_owned());
     overwrite.insert("enable-audio".to_owned(), "Y".to_owned());
+    overwrite.insert("enable-remote-restart".to_owned(), "Y".to_owned());
+    overwrite.insert("enable-block-input".to_owned(), "Y".to_owned());
+    overwrite.insert("enable-privacy-mode".to_owned(), "Y".to_owned());
+    overwrite.insert("enable-terminal".to_owned(), "Y".to_owned());
+    overwrite.insert("enable-tunnel".to_owned(), "Y".to_owned());
+    overwrite.insert("enable-remote-printer".to_owned(), "Y".to_owned());
+    overwrite.insert("enable-camera".to_owned(), "Y".to_owned());
+    overwrite.insert("allow-remote-config-modification".to_owned(), "Y".to_owned());
     overwrite.insert("access-mode".to_owned(), "full".to_owned());
     overwrite.insert("enable-check-update".to_owned(), "N".to_owned());
     overwrite.insert("allow-auto-update".to_owned(), "N".to_owned());
@@ -66,13 +90,19 @@ pub fn configure_brand() {
         "verification-method".to_owned(),
         "use-permanent-password".to_owned(),
     );
-    hard.insert("disable-ab".to_owned(), "Y".to_owned());
-    hard.insert("disable-account".to_owned(), "Y".to_owned());
     hard.insert("show-scam-warning".to_owned(), "N".to_owned());
     hard.insert("enable-keyboard".to_owned(), "Y".to_owned());
     hard.insert("enable-clipboard".to_owned(), "Y".to_owned());
     hard.insert("enable-file-transfer".to_owned(), "Y".to_owned());
     hard.insert("enable-audio".to_owned(), "Y".to_owned());
+    hard.insert("enable-remote-restart".to_owned(), "Y".to_owned());
+    hard.insert("enable-block-input".to_owned(), "Y".to_owned());
+    hard.insert("enable-privacy-mode".to_owned(), "Y".to_owned());
+    hard.insert("enable-terminal".to_owned(), "Y".to_owned());
+    hard.insert("enable-tunnel".to_owned(), "Y".to_owned());
+    hard.insert("enable-remote-printer".to_owned(), "Y".to_owned());
+    hard.insert("enable-camera".to_owned(), "Y".to_owned());
+    hard.insert("allow-remote-config-modification".to_owned(), "Y".to_owned());
     hard.insert("access-mode".to_owned(), "full".to_owned());
     hard.insert("enable-check-update".to_owned(), "N".to_owned());
     hard.insert("allow-auto-update".to_owned(), "N".to_owned());
